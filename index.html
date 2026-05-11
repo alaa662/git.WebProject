@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>To Do List App</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="task-manager">
+
+    <h1>Task Manager</h1>
+
+    <button id="darkModeBtn">🌙</button>
+
+    <div class="task-input">
+
+      <input 
+      type="text" 
+      id="taskInput" 
+      placeholder="What needs to be done?"
+      >
+
+      <input
+      type="text"
+      id="timeInput"
+      placeholder="MM:SS"
+      >
+
+      <button id="addBtn">
+        Add Task
+      </button>
+
+    </div>
+
+    <input 
+    type="text"
+    id="searchInput"
+    placeholder="Search tasks..."
+    >
+
+    <ul id="taskList"></ul>
+
+  </div>
+
+  <audio id="doneSound" src="success.mp3"></audio>
+
+  <div id="resultBox" class="result-box"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
